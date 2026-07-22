@@ -6,6 +6,7 @@
 @import url("../src/output.css");
 
 @import url("../components/nav.css");
+@import url("../components/hero.css");
 
 html {
   font-size: 62.5%;
