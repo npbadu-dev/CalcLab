@@ -7,111 +7,85 @@
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body class="">
-    <div class="header-top-main flex justify-between grid-cols-12 logo-box">
-      <div class="header-top-logo col-span-2">
-        <i class="fa-solid fa-code"></i>
-        <span class="logo-heading-1">Calc</span>
-        <span class="logo-heading-2">Lab</span>
+    <header>
+      <div class="header-top-main flex justify-between grid-cols-12 logo-box">
+        <div class="header-top-logo col-span-2">
+          <i class="fa-solid fa-code"></i>
+          <span class="logo-heading-1">Calc</span>
+          <span class="logo-heading-2">Lab</span>
+        </div>
+        <div
+          class="header-top-toggle col-span-10 flex items-center justify-center gap-11"
+        >
+          <button class="theme-toggle theme-toggle-dark btn">
+            <i class="fa-solid fa-sun"></i>
+          </button>
+          <a href="#" class="github-icon"
+            ><i class="fa-brands fa-github"></i
+          ></a>
+        </div>
       </div>
-      <div class="header-top-toggle col-span-10 flex items-center justify-center gap-11">
-        <button class="theme-toggle theme-toggle-dark btn">
-          <i class="fa-solid fa-sun"></i>
-        </button>
-        <a href="#" class="github-icon"><i class="fa-brands fa-github"></i></a>
-      </div>
-    </div>
 
-    <div class="main-container grid grid-cols-12 gap-4">
-      <div class="container-1 col-span-3 md:col-span-2 h-screen flex flex-col">
-        <ul class="navigation flex flex-col gap-10">
-          <li class="hidden">
-            <a href="#" class="flex gap-2"><i class="fa-solid fa-bars"></i></a>
-          </li>
-          <li>
-            <a href="#" class="flex gap-2">
-              <i class="fa-solid fa-house"></i>
-              <span>Home</span>
-            </a>
-          </li>
-          <li>
-            <a href="#" class="flex gap-2">
-              <i class="fa-solid fa-border-all"></i>
-              <span>All Projects</span>
-            </a>
-          </li>
-          <li>
-            <a href="#" class="flex gap-2">
-              <i class="fa-solid fa-calculator"></i>
-              <span>Calculators</span>
-            </a>
-          </li>
-          <li>
-            <a href="#" class="flex gap-2">
-              <i class="fa-solid fa-square-root-variable"></i>
-              <span>Math Tools</span>
-            </a>
-          </li>
-          <li>
-            <a href="#" class="flex gap-2">
-              <i class="fa-solid fa-users"></i>
-              <span>Management</span>
-            </a>
-          </li>
-          <li>
-            <a href="#" class="flex gap-2">
-              <i class="fa-solid fa-clock"></i>
-              <span>Time Tools</span>
-            </a>
-          </li>
-          <li>
-            <a href="#" class="flex gap-2">
-              <i class="fa-solid fa-gamepad"></i>
-              <span>Fun Tools</span>
-            </a>
-          </li>
-          <li>
-            <a href="#" class="flex gap-2">
-              <i class="fa-solid fa-star"></i>
-              <span>Favorites</span>
-            </a>
-          </li>
-          <li>
-            <a href="#" class="flex gap-2">
-              <i class="fa-solid fa-user"></i>
-              <span>Profile</span>
-            </a>
-          </li>
-        </ul>
-      </div>
-      <div class="container-2 col-span-9 md:col-span-10 pr-12">
-        <main>
-          <div class="main-container grid grid-cols-12 gap-4">
-            <div class="hero-section col-span-9 md:col-span-10">
-              <div class="hero-text-container col-span-8">
-                <p class="main-heading">30+ Mini Projects</p>
-                <p class="sub-heading">One Place. All working.</p>
-                <p class="description">A collection of useful calculators, converters, tools, games and mini apps build with ♥️</p>
-                <div class="hero-feature-container">
-                  <div class="hero-feature">
-                    <div class="hero-feature-icon"><i class="fa-solid fa-bolt-lightning"></i></div>
-                    <div class="hero-feature-text">All Projects fully Functional</div>
-                  </div>
-                  <div class="hero-feature"></div>
-                  <div class="hero-feature"></div>
-                </div>
-              </div>
-              <div class="hero-illustration col-span-4">
-                <img src="assets/img/hero-img-illustration-dark.png" class="hero-ill" alt="laptop illustration">
-              </div>
-            </div>
-            <div class="search-section"></div>
-            <div class="project-card-section"></div>
-          </div>
-        </main>
-
-        <footer></footer>
-      </div>
-    </div>
+      <ul class="navigation flex flex-col gap-10">
+        <li class="hidden">
+          <a href="#" class="flex gap-2"><i class="fa-solid fa-bars"></i></a>
+        </li>
+        <li>
+          <a href="#" class="flex gap-2">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="flex gap-2">
+            <i class="fa-solid fa-border-all"></i>
+            <span>All Projects</span>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="flex gap-2">
+            <i class="fa-solid fa-calculator"></i>
+            <span>Calculators</span>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="flex gap-2">
+            <i class="fa-solid fa-square-root-variable"></i>
+            <span>Math Tools</span>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="flex gap-2">
+            <i class="fa-solid fa-users"></i>
+            <span>Management</span>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="flex gap-2">
+            <i class="fa-solid fa-clock"></i>
+            <span>Time Tools</span>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="flex gap-2">
+            <i class="fa-solid fa-gamepad"></i>
+            <span>Fun Tools</span>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="flex gap-2">
+            <i class="fa-solid fa-star"></i>
+            <span>Favorites</span>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="flex gap-2">
+            <i class="fa-solid fa-user"></i>
+            <span>Profile</span>
+          </a>
+        </li>
+      </ul>
+    </header>
 
     <script src="js/app.js"></script>
     <script
