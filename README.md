@@ -64,6 +64,11 @@
 | Card Padding   | `24px`       | `24px`       |
 | Transition     | `200ms ease` | `200ms ease` |
 
+the above design system will not work
+i will add new design system
+
+
+
 ## UI component Inventory
 1. Input (Search)
 2. Card
