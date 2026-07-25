@@ -1,5 +1,18 @@
-.theme-toggle-btn{
-    border: 2px solid var(--color-border);
-    padding: 8px 17px;
-    border-radius: 22px;
+.theme-toggle-btn {
+  border: 2px solid var(--color-border);
+  padding: 8px 17px;
+  border-radius: 22px;
+  transition: all 0.3s ease-in-out;
+}
+.theme-toggle-btn:hover {
+  cursor: pointer;
+  border: 2px solid var(--color-border-hover);
+  background-color: var(--color-toggle-bg-hover);
+}
+.github-icon {
+  transition: all 0.3s ease-in-out;
+}
+.github-icon:hover{
+    color: var(--color-github-bg-hover);
+    scale: 1.2;
 }

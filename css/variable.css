@@ -13,6 +13,8 @@
   --color-surface-hover: #171e30;
   --color-border: #232a3d;
   --color-border-hover: #3b4258;
+  --color-toggle-bg-hover: #212940; /* -----new added ----- */
+  --color-github-bg-hover: #858586; /* -----new added ----- */
 
 
   /* ---------- Text (DARK) ---------- */
