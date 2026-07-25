@@ -1,1 +1,9 @@
 @import "tailwindcss";
+
+body{
+    background-color: var(--color-bg);
+    color: var(--color-text-primary);
+}
+html{
+    font-size: 62.5%;
+}

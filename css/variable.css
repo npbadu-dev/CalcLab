@@ -13,6 +13,9 @@
   --color-surface-hover: #171e30;
   --color-border: #232a3d;
   --color-border-hover: #3b4258;
+  --color-toggle-bg-hover: #212940; /* -----new added ----- */
+  --color-github-bg-hover: #858586; /* -----new added ----- */
+
 
   /* ---------- Text (DARK) ---------- */
   --color-text-primary: #f8fafc;
@@ -100,13 +103,15 @@
    (brand colors, spacing, radius, typography, breakpoints)
    is inherited from :root above.
    ========================================================= */
-:root[data-theme="light"] {
+.light {
   --color-bg: #ffffff;
   --color-sidebar-bg: #ffffff;
   --color-surface: #ffffff;
   --color-surface-hover: #f8fafc;
   --color-border: #e2e8f0;
   --color-border-hover: #cbd5e1;
+   --color-toggle-bg-hover: #d3d3d3; /* -----new added ----- */
+  --color-github-bg-hover: #2563eb; /* -----new added ----- */
 
   --color-text-primary: #0f172a;
   --color-text-secondary: #64748b;
