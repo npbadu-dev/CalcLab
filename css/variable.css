@@ -14,6 +14,7 @@
   --color-border: #232a3d;
   --color-border-hover: #3b4258;
 
+
   /* ---------- Text (DARK) ---------- */
   --color-text-primary: #f8fafc;
   --color-text-secondary: #94a3b8;
@@ -100,7 +101,7 @@
    (brand colors, spacing, radius, typography, breakpoints)
    is inherited from :root above.
    ========================================================= */
-:root[data-theme="light"] {
+.light {
   --color-bg: #ffffff;
   --color-sidebar-bg: #ffffff;
   --color-surface: #ffffff;
