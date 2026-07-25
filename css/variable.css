@@ -1,13 +1,137 @@
-:root{
-    --background-color: #0B1220;
-    --primary-text: #F8FAFC;
-    --nav-background-color: #090d22;
-    --logo-box-bg-color: #091127;
-    --logo-box-color: #7b2cbf;
-    --logo-heading-color: #c77dff;
-    --logo-toggle-color: #fff;
+/* =========================================================
+   CalcLab — Base Theme Variables
+   Default (:root) = DARK. Light mode overrides via [data-theme="light"].
+   Brand + accent colors are theme-agnostic — same in both modes,
+   only surface/text/border/shadow tokens swap.
+   ========================================================= */
+
+:root {
+  /* ---------- Surfaces (DARK — default) ---------- */
+  --color-bg: #0a0e1a;
+  --color-sidebar-bg: #0d1220;
+  --color-surface: #131826; /* cards, search bar, chips */
+  --color-surface-hover: #171e30;
+  --color-border: #232a3d;
+  --color-border-hover: #3b4258;
+
+  /* ---------- Text (DARK) ---------- */
+  --color-text-primary: #f8fafc;
+  --color-text-secondary: #94a3b8;
+  --color-text-tertiary: #5c6579;
+  --color-link: #60a5fa;
+
+  /* ---------- Theme-dependent accents (DARK) ---------- */
+  --color-section-header: #a78bfa; /* light violet in dark mode */
+  --color-nav-active-bg: #1e293b;
+  --color-toggle-icon: #cbd5e1; /* moon icon */
+
+  /* ---------- Brand + category accents (SAME in both themes) ---------- */
+  --color-primary: #3b82f6; /* brand blue */
+  --color-secondary: #8b5cf6; /* violet */
+  --color-accent-pink: #ec4899;
+  --color-accent-green: #22c55e;
+  --color-accent-orange: #f97316;
+  --color-accent-teal: #06b6d4;
+  --color-accent-amber: #fbbf24;
+  --color-accent-red: #ef4444; /* heart / favorites */
+
+  --gradient-hero: linear-gradient(90deg, #60a5fa, #a78bfa);
+  --gradient-laptop-glow: radial-gradient(ellipse, #4c1d95, #1e1b4b);
+
+  /* ---------- Typography ---------- */
+  --font-family: "Inter", -apple-system, sans-serif;
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 14px;
+  --text-md: 16px;
+  --text-lg: 20px;
+  --text-xl: 24px;
+  --text-2xl: 32px;
+  --text-3xl: 42px;
+  --text-4xl: 48px;
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-extrabold: 800;
+
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0;
+
+  /* ---------- Spacing scale ---------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* ---------- Radius ---------- */
+  --radius-sm: 8px; /* nav items */
+  --radius-md: 10px; /* inputs, chips, icon tiles */
+  --radius-lg: 12px; /* cards */
+  --radius-xl: 14px; /* cards, large surfaces */
+  --radius-full: 999px; /* pills, avatar, FAB */
+
+  /* ---------- Shadows (DARK) ---------- */
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.2);
+  --shadow-card-hover: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-glow-primary: 0 0 0 3px rgba(59, 130, 246, 0.15);
+  --shadow-fab: 0 4px 12px rgba(139, 92, 246, 0.35);
+
+  /* ---------- Motion ---------- */
+  --transition-fast: 150ms ease;
+  --transition-base: 200ms ease-out;
+  --transition-theme: 200ms ease; /* bg/color/border swap on toggle */
+
+  /* ---------- Breakpoints (reference only — use in media queries, not var()) ---------- */
+  --bp-mobile: 480px;
+  --bp-tablet: 768px;
+  --bp-laptop: 1024px;
+  --bp-desktop: 1280px;
 }
-.light{
-    --background-color: #F8FAFC;
-    --primary-text: #0F172A;
+
+/* =========================================================
+   LIGHT MODE — overrides only. Everything not redeclared here
+   (brand colors, spacing, radius, typography, breakpoints)
+   is inherited from :root above.
+   ========================================================= */
+:root[data-theme="light"] {
+  --color-bg: #ffffff;
+  --color-sidebar-bg: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-hover: #f8fafc;
+  --color-border: #e2e8f0;
+  --color-border-hover: #cbd5e1;
+
+  --color-text-primary: #0f172a;
+  --color-text-secondary: #64748b;
+  --color-text-tertiary: #94a3b8;
+  --color-link: #3b82f6;
+
+  --color-section-header: #3b82f6; /* shifts from violet → blue in light */
+  --color-nav-active-bg: #eff6ff;
+  --color-toggle-icon: #f59e0b; /* sun icon, amber */
+
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-card-hover: 0 8px 20px rgba(0, 0, 0, 0.1);
+  --shadow-glow-primary: 0 0 0 3px rgba(59, 130, 246, 0.15);
+  --shadow-fab: 0 4px 12px rgba(139, 92, 246, 0.35);
+}
+
+/* Smooth theme swap — apply to elements that use the swapped tokens */
+body,
+.sidebar,
+.card,
+.nav-item,
+input,
+button {
+  transition:
+    background-color var(--transition-theme),
+    color var(--transition-theme),
+    border-color var(--transition-theme);
 }
