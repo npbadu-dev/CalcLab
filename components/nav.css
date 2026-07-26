@@ -67,3 +67,14 @@
 .logo-name {
   color: var(--color-logo-name-header);
 }
+
+.nav-link-btn {
+  background-color: transparent;
+  color: var(--color-text-secondary);
+  transition: all 0.3s ease;
+  padding: 3px 40% 3px 15px;
+}
+.nav-link-btn:hover {
+  background-color: var(--color-surface);
+  color: var(--color-nav-link-btn-hover);
+}
