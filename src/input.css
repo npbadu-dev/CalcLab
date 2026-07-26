@@ -10,3 +10,14 @@ html{
 .section{
     height: 300px;
 }
+main{
+    margin-left:var(--sidebar-width);
+    padding-top:var(--header-height);
+    min-height:100vh;
+}
+footer{
+    margin-left:var(--sidebar-width);
+    background:#111;
+    color:white;
+    padding:50px;
+}

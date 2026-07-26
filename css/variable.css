@@ -16,7 +16,6 @@
   --color-toggle-bg-hover: #212940; /* -----new added ----- */
   --color-github-bg-hover: #858586; /* -----new added ----- */
 
-
   /* ---------- Text (DARK) ---------- */
   --color-text-primary: #f8fafc;
   --color-text-secondary: #94a3b8;
@@ -97,6 +96,10 @@
   --bp-tablet: 768px;
   --bp-laptop: 1024px;
   --bp-desktop: 1280px;
+
+  /* ------------- Size ------------------------------- */
+  --sidebar-width: 300px;
+  --header-height: 80px;
 }
 
 /* =========================================================
@@ -111,7 +114,7 @@
   --color-surface-hover: #f8fafc;
   --color-border: #e2e8f0;
   --color-border-hover: #cbd5e1;
-   --color-toggle-bg-hover: #d3d3d3; /* -----new added ----- */
+  --color-toggle-bg-hover: #d3d3d3; /* -----new added ----- */
   --color-github-bg-hover: #2563eb; /* -----new added ----- */
 
   --color-text-primary: #0f172a;
