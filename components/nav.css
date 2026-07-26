@@ -20,3 +20,13 @@
     color: var(--color-github-bg-hover);
     scale: 1.2;
 }
+
+/* Side Bar Navigation */
+.nav-side-bar{
+  width: 300px;
+  background-color: red;
+  height: 100%;
+  position: fixed;
+  padding-top: 0px;
+  z-index: 100;
+}
