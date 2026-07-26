@@ -1,8 +1,15 @@
+.header-top {
+  position: fixed;
+  top: var(--space-6);
+  right: 30px;
+}
 .theme-toggle-btn {
   border: 2px solid var(--color-border);
   padding: 8px 17px;
   border-radius: 22px;
   transition: all 0.3s ease-in-out;
+
+  font-size: var(--text-md);
 }
 .theme-toggle-btn:hover {
   cursor: pointer;
@@ -10,23 +17,27 @@
   background-color: var(--color-toggle-bg-hover);
   transform: translateY(-3px);
 }
-.theme-toggle-btn:active{
-    transform: translateY(2px);
+.theme-toggle-btn:active {
+  transform: translateY(2px);
 }
 .github-icon {
   transition: all 0.3s ease-in-out;
+  
 }
-.github-icon:hover{
-    color: var(--color-github-bg-hover);
-    scale: 1.2;
+.github-icon:hover {
+  color: var(--color-github-bg-hover);
+  scale: 1.2;
 }
 
 /* Side Bar Navigation */
-.nav-side-bar{
+.nav-side-bar {
   width: 300px;
-  background-color: red;
+  background-color: var(--color-sidebar-bg);
   height: 100%;
+
   position: fixed;
-  padding-top: 0px;
-  z-index: 100;
+  top: 0;
+  left: 0;
+
+
 }
