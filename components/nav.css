@@ -78,3 +78,7 @@
   background-color: var(--color-surface);
   color: var(--color-nav-link-btn-hover);
 }
+.nav-link-btn:active{
+  color: #3B82F6;
+  background-color: #1E293B;
+}
