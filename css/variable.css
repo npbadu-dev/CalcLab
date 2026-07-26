@@ -13,9 +13,6 @@
   --color-surface-hover: #171e30;
   --color-border: #232a3d;
   --color-border-hover: #3b4258;
-  --color-toggle-bg-hover: #212940; /* -----new added ----- */
-  --color-github-bg-hover: #858586; /* -----new added ----- */
-
 
   /* ---------- Text (DARK) ---------- */
   --color-text-primary: #f8fafc;
@@ -25,6 +22,7 @@
 
   /* ---------- Theme-dependent accents (DARK) ---------- */
   --color-section-header: #a78bfa; /* light violet in dark mode */
+  --color-logo-name-header: #fff;
   --color-nav-active-bg: #1e293b;
   --color-toggle-icon: #cbd5e1; /* moon icon */
 
@@ -96,6 +94,16 @@
   --bp-tablet: 768px;
   --bp-laptop: 1024px;
   --bp-desktop: 1280px;
+
+  /* ********** newly added ************* */
+  /* ------------- Size ------------------------------- */
+  --sidebar-width: 300px;
+  --header-height: 80px;
+
+  /* ---------------------- Color ------------------------- */
+  --color-toggle-bg-hover: #212940; /* -----new added ----- */
+  --color-github-bg-hover: #858586; /* -----new added ----- */
+  --color-nav-link-btn-hover: #cbd5e1;
 }
 
 /* =========================================================
@@ -110,8 +118,6 @@
   --color-surface-hover: #f8fafc;
   --color-border: #e2e8f0;
   --color-border-hover: #cbd5e1;
-   --color-toggle-bg-hover: #d3d3d3; /* -----new added ----- */
-  --color-github-bg-hover: #2563eb; /* -----new added ----- */
 
   --color-text-primary: #0f172a;
   --color-text-secondary: #64748b;
@@ -119,6 +125,7 @@
   --color-link: #3b82f6;
 
   --color-section-header: #3b82f6; /* shifts from violet → blue in light */
+  --color-logo-name-header: #111;
   --color-nav-active-bg: #eff6ff;
   --color-toggle-icon: #f59e0b; /* sun icon, amber */
 
@@ -126,6 +133,11 @@
   --shadow-card-hover: 0 8px 20px rgba(0, 0, 0, 0.1);
   --shadow-glow-primary: 0 0 0 3px rgba(59, 130, 246, 0.15);
   --shadow-fab: 0 4px 12px rgba(139, 92, 246, 0.35);
+
+  /* ********** newly added ************* */
+  /* ---------------------- Color ------------------------- */
+  --color-toggle-bg-hover: #d3d3d3; /* -----new added ----- */
+  --color-github-bg-hover: #2563eb; /* -----new added ----- */
 }
 
 /* Smooth theme swap — apply to elements that use the swapped tokens */
