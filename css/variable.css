@@ -25,6 +25,7 @@
 
   /* ---------- Theme-dependent accents (DARK) ---------- */
   --color-section-header: #a78bfa; /* light violet in dark mode */
+  --color-logo-name-header: #fff;
   --color-nav-active-bg: #1e293b;
   --color-toggle-icon: #cbd5e1; /* moon icon */
 
@@ -119,6 +120,7 @@
   --color-link: #3b82f6;
 
   --color-section-header: #3b82f6; /* shifts from violet → blue in light */
+  --color-logo-name-header: #111;
   --color-nav-active-bg: #eff6ff;
   --color-toggle-icon: #f59e0b; /* sun icon, amber */
 

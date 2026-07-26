@@ -1,6 +1,6 @@
 .header-top {
   position: fixed;
-  top: var(--space-6);
+  /* top: var(--space-6); */
   right: 30px;
 }
 .theme-toggle-btn {
@@ -22,7 +22,7 @@
 }
 .github-icon {
   transition: all 0.3s ease-in-out;
-  
+  font-size: var(--space-8);
 }
 .github-icon:hover {
   color: var(--color-github-bg-hover);
@@ -38,6 +38,22 @@
   position: fixed;
   top: 0;
   left: 0;
+}
+.logo-box {
+  position: relative;
+  color: var(--color-section-header);
+}
+.logo-box::after {
+  content: "";
+  position: absolute;
+  left: -52px; /* equals your sidebar left padding (pl-13 = 3.25rem = 52px) */
+  top: 44px;
 
+  width: 320px;
+  height: 1px;
 
+  background: var(--color-border);
+}
+.logo-name{
+  color: var(--color-logo-name-header);
 }
