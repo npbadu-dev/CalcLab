@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A beginner JavaScript project for generating a personal profile card."
+    />
+    <title>Personal Profile Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="site-header">
+        <a
+          class="back-link"
+          href="../../index.html"
+          aria-label="Back to project library"
+        >
+          <span aria-hidden="true">&larr;</span> Project library
+        </a>
+        <span class="project-tag">S02 / 01</span>
+      </header>
+
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">JavaScript fundamentals</p>
+        <h1 id="page-title">Personal Profile Generator</h1>
+        <p class="intro-copy">
+          Turn a few details into a profile card. This small project practices
+          variables, strings, template literals, and conditional logic.
+        </p>
+      </section>
+
+      <section class="workspace" aria-label="Profile generator">
+        <form class="profile-form" id="profileForm">
+          <div class="section-heading">
+            <span class="step-number">01</span>
+            <div>
+              <p class="section-label">Your details</p>
+              <h2>Build a profile</h2>
+            </div>
+          </div>
+
+          <div class="field-grid">
+            <label class="field field-wide">
+              <span>Name</span>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                placeholder="e.g. Amina Yusuf"
+                autocomplete="name"
+                required
+                maxlength="40"
+              />
+            </label>
+            <label class="field">
+              <span>Age</span>
+              <input
+                id="age"
+                name="age"
+                type="number"
+                placeholder="e.g. 22"
+                min="1"
+                max="120"
+                required
+              />
+            </label>
+            <label class="field">
+              <span>Location</span>
+              <input
+                id="location"
+                name="location"
+                type="text"
+                placeholder="e.g. Accra"
+                autocomplete="address-level2"
+                required
+                maxlength="40"
+              />
+            </label>
+            <label class="field field-wide">
+              <span>Role or focus</span>
+              <input
+                id="role"
+                name="role"
+                type="text"
+                placeholder="e.g. Frontend developer"
+                required
+                maxlength="50"
+              />
+            </label>
+          </div>
+
+          <label class="field">
+            <span>One-line introduction</span>
+            <textarea
+              id="bio"
+              name="bio"
+              rows="3"
+              placeholder="What are you learning or building?"
+              maxlength="120"
+              required
+            ></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button class="button button-primary" type="submit">
+              Generate profile <span aria-hidden="true">&rarr;</span>
+            </button>
+            <button class="button button-quiet" id="resetButton" type="button">
+              Reset
+            </button>
+          </div>
+          <p
+            class="form-message"
+            id="formMessage"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </form>
+
+        <aside class="preview-panel" aria-labelledby="preview-title">
+          <div class="preview-topline">
+            <span class="step-number">02</span>
+            <span class="section-label">Live preview</span>
+          </div>
+          <div class="profile-card" id="profileCard">
+            <div class="avatar" id="avatar" aria-hidden="true">?</div>
+            <p class="card-kicker" id="cardKicker">Your profile</p>
+            <h2 id="preview-title">A profile is waiting</h2>
+            <p class="card-role" id="cardRole">
+              Fill in the form to introduce yourself.
+            </p>
+            <p class="card-bio" id="cardBio">
+              Your one-line introduction will appear here.
+            </p>
+            <div class="card-meta">
+              <span id="cardAge">Age --</span>
+              <span class="meta-dot" aria-hidden="true"></span>
+              <span id="cardLocation">Location --</span>
+            </div>
+          </div>
+          <p class="preview-note">
+            Your generated card updates when you submit the form.
+          </p>
+        </aside>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -3,100 +3,116 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CalcLab - A js project playground</title>
-    <link rel="stylesheet" href="css/style.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    <title>JavaScript Project Library</title>
+    <meta
+      name="description"
+      content="Every JavaScript project I build while learning, in one place."
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
   </head>
-  <body class="">
-    <header class="header-top pt-7">
-      <div class="header-container flex justify-end gap-20">
-        <div class="theme-toggle-btn flex items-center justify-center gap-5">
-          <i class="fa-solid fa-moon toggle-mode"></i>
-          <span>Dark Mode</span>
+  <body>
+    <header class="top">
+      <div class="wrap">
+        <div class="logo"><span class="chip">JS</span> Project Library</div>
+        <div class="top-meter">
+          <div class="bar"><i id="topBar"></i></div>
+          <span id="topPct">0%</span>
         </div>
-        <div class="github-icon flex items-center justify-center">
-          <a href="https://github.com/npbadu-dev" target="_blank"
-            ><i class="fa-brands fa-github"></i
-          ></a>
-        </div>
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          type="button"
+          aria-pressed="false"
+          aria-label="Switch to dark mode"
+        >
+          Dark mode
+        </button>
       </div>
     </header>
-    <nav class="nav-side-bar hidden lg:block pt-7 pl-13 text-[1.8rem]">
-      <div class="nav-bar flex flex-col gap-12">
-        <div class="logo-box flex gap-8 text-[2.2rem]">
-          <div class="logo-icon"><i class="fa-solid fa-code"></i></div>
-          <div class="logo-name-box">
-            <span class="logo-name">Calc</span>Lab
-          </div>
-        </div>
-        <!-- <hr class="border-gray-700"> -->
-        <ul class="navigation-link flex flex-col gap-5">
-          <li>
-            <a href="#" class="nav-link-btn">
-              <i class="fa-solid fa-home"></i>
-              <span>Home</span>
-            </a>
-          </li>
-          <!-- <li>
-            <a href="#calculator"
-               class="nav-link-btn"><i class="fa-solid fa-bars-progress"></i>
-              <span>All Projects</span>
-            </a>
-          </li> -->
-          <li>
-            <a href="#calculator"
-               class="nav-link-btn"><i class="fa-solid fa-calculator"></i>
-              <span>Calculator</span>
-            </a>
-          </li>
-          <li>
-            <a href="#math" class="nav-link-btn">
-              <i class="fa-solid fa-square-root-variable"></i>
-              <span>Mathematics</span>
-            </a>
-          </li>
-          <li>
-            <a href="#management" class="nav-link-btn">
-              <i class="fa-solid fa-database"></i>
-              <span>Management</span>
-            </a>
-          </li>
-          <li>
-            <a href="#time" class="nav-link-btn">
-              <i class="fa-solid fa-clock"></i>
-              <span>Time Tools</span>
-            </a>
-          </li>
-          <li>
-            <a href="#fun" class="nav-link-btn">
-              <i class="fa-solid fa-palette"></i>
-              <span>Fun & Utilities</span>
-            </a>
-          </li>
-          <li>
-            <a href="#" class="nav-link-btn">
-              <i class="fa-solid fa-user"></i>
-              <span>Profile</span>
-            </a>
-          </li>
-        </ul>
-      </div>
-    </nav>
 
     <main>
-      <div id="hero" class="hero-section section">hero</div>
-      <div id="search" class="search-section section">search bar</div>
-      <div id="calculator" class="calculator-section section">calculator</div>
-      <div id="math" class="math-section section">Mathematics</div>
-      <div id="management" class="management-section section">Management</div>
-      <div id="time" class="time-section section">Time</div>
-      <div id="fun" class="fun-section section">Fun</div>
+      <section class="hero">
+        <div class="wrap">
+          <p class="kicker">
+            One repository · <b>every project</b> · built in order
+          </p>
+          <h1>Learning JavaScript by shipping, not by watching.</h1>
+          <p>
+            Every project from the course path and beyond lives in its own
+            folder in this repo, with its own HTML, CSS and JS. Finished ones
+            are clickable. The rest are the road ahead.
+          </p>
+
+          <div class="stats">
+            <div class="stat">
+              <span class="n" id="sTotal">0</span
+              ><span class="l">Projects planned</span>
+            </div>
+            <div class="stat">
+              <span class="n" id="sDone">0</span><span class="l">Built</span>
+            </div>
+            <div class="stat">
+              <span class="n" id="sLeft">0</span
+              ><span class="l">Remaining</span>
+            </div>
+            <div class="stat">
+              <span class="n" id="sGroups">0</span
+              ><span class="l">Sections</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="controls">
+        <div class="wrap">
+          <input
+            class="search"
+            id="q"
+            type="search"
+            placeholder="Search projects…"
+            aria-label="Search projects"
+          />
+          <div
+            class="seg"
+            id="statusSeg"
+            role="group"
+            aria-label="Filter by status"
+          >
+            <button data-status="all" aria-pressed="true">All</button>
+            <button data-status="done" aria-pressed="false">Built</button>
+            <button data-status="todo" aria-pressed="false">Planned</button>
+          </div>
+          <div
+            class="seg"
+            id="levelSeg"
+            role="group"
+            aria-label="Filter by difficulty"
+          >
+            <button data-level="0" aria-pressed="true">Any level</button>
+            <button data-level="1" aria-pressed="false">1–2</button>
+            <button data-level="3" aria-pressed="false">3</button>
+            <button data-level="4" aria-pressed="false">4–5</button>
+          </div>
+          <span class="count" id="count"></span>
+        </div>
+      </div>
+
+      <section class="groups"><div class="wrap" id="groups"></div></section>
     </main>
-    <footer>Footer</footer>
-    <script type="module" src="data/project.js"></script>
-    <!-- <script src="js/app.js"></script> -->
+
+    <footer class="foot">
+      <div class="wrap">
+        <span>JavaScript Project Library</span>
+        <span id="footNote"></span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
   </body>
 </html>

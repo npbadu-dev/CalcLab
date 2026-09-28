@@ -1,82 +1,102 @@
-# CalcLab project - all mini project in one site
+# JavaScript Project Library
 
-## What is CalcLab?
+Every JavaScript project I build while learning, kept in one repository instead
+of scattered across dozens of them. Each project is a self-contained folder with
+its own `index.html`, `style.css`, `script.js` and `README.md`. The root
+`index.html` is the index page that links to all of them.
 
-- CalcLab is a site, where you can find every project that i developed in the phase of learning javascript.
+## Structure
 
-## Who is it for?
+```
+.
+├── Section-02/
+│   ├── 01-personal-profile-generator/
+│   └── 02-grade-calculator/
+│   ├── index.html
+│   ├── README.md
+│   ├── script.js
+│   ├── style.css
+│   └── variable.css
+├── s02-02-grade-calculator/
+├── s03-01-personal-profile-generator/
+├── rw-01-personal-bookmark-manager/
+├── pf-01-personal-knowledge-vault/
+├── index.html      ← this index page
+├── style.css
+└── README.md
+```
 
-- It is for every fresher developer, who are new in this field and want to build a real life project, then can use it as an inspiration and start building by themselves.
+### Folder naming
 
-## Why am I building it?
+```
+Section-<section number>/<number>-<slug of the title>
+```
 
-- I am building this because I want to list all my project that i develop while learning.
-- Instead of creating many different repositories or folder for each mini project it became very messy, so I decide to create a website where I can showcase all my project which help me to manage and can also be helpful for other developer.
+For example, the first project in Section 02 lives at:
 
-## What problem does it solve?
+```
+Section-02/01-personal-profile-generator/
+```
 
-- This help me to manage all my practice project in one place, so it is very helpful for revising or reviewing my project.
-- This solve, the messy file problem.
+The page generates that path from the data, so the folder must match. Group ids:
 
-## What are the MVP features?
+| id    | Group                             |
+| ----- | --------------------------------- |
+| `s02` | Fundamentals                      |
+| `s03` | Functions, objects and arrays     |
+| `s07` | DOM, events and state             |
+| `s09` | Data structures and modern syntax |
+| `s10` | Functions in depth                |
+| `s11` | Working with arrays               |
+| `s12` | Numbers, dates and timers         |
+| `s13` | Advanced DOM                      |
+| `s14` | Object-oriented JavaScript        |
+| `s15` | Maps, geolocation and persistence |
+| `s16` | Asynchronous JavaScript           |
+| `s17` | Modules and tooling               |
+| `s18` | MVC and data-driven apps          |
+| `rw`  | Real-world applications           |
+| `pf`  | Portfolio track                   |
 
-- This project is not a very functional fully-functional project, this is only my portfolio type project of my practice project.
-- The MVP features are:
+The number is the project's position in its group, starting at `01`.
 
-1. search to find project
-2. dark and light toggle.
+## Marking a project as built
 
-## What features can wait until version 2?
+Open `index.html`, find the project in the `GROUPS` array, and flip `built`:
 
-- At the beginning I will only make it showcasing, I will later add a functional activities, like searching.
+```js
+{ t:"Grade Calculator", d:1, s:"Totals, average and multi-branch grading.", built:true },
+```
 
----
+That single change makes the card clickable, links it to its folder, updates the
+group's `x / y built` line, the four hero stats and the progress bar in the
+header.
 
----
+## Adding a project
 
-## Project Card Information
+Push a new object onto the right `items` array:
 
-- Each project card has the following details:-
+```js
+{ t:"Markdown Note Editor", d:3, s:"Live preview and local persistence.", built:false },
+```
 
-1. Project Name
-2. Related Icon
-3. Description
-4. Category
-5. Live Demo Link
-6. Total Time Taken
-7. Build Date
+Add it at the end of a group so existing folder numbers don't shift. To start a
+whole new group, add another object to `GROUPS`:
 
-- The following details will show at the beginning:-
+```js
+{ id:"lab", name:"Experiments", items:[ /* ... */ ] },
+```
 
-1. Project Name
-2. Related Icon
-3. Live Demo Link
-4. More Detail button
+Nothing else in the file needs editing — the page, filters, counts and progress
+bar all derive from this array.
 
-## Design System:
+### Difficulty
 
-| Component      | Light Mode   | Dark Mode    |
-| -------------- | ------------ | ------------ |
-| Background     | `#F8FAFC`    | `#0B1220`    |
-| Surface        | `#FFFFFF`    | `#111827`    |
-| Hover Surface  | `#F1F5F9`    | `#1A2332`    |
-| Border         | `#E5E7EB`    | `#243041`    |
-| Primary Text   | `#0F172A`    | `#F8FAFC`    |
-| Secondary Text | `#64748B`    | `#CBD5E1`    |
-| Muted Text     | `#94A3B8`    | `#94A3B8`    |
-| Primary Blue   | `#2563EB`    | `#2563EB`    |
-| Success        | `#22C55E`    | `#22C55E`    |
-| Warning        | `#F59E0B`    | `#F59E0B`    |
-| Danger         | `#EF4444`    | `#EF4444`    |
-| Radius         | `20px`       | `20px`       |
-| Font           | `Inter`      | `Inter`      |
-| Max Width      | `1280px`     | `1280px`     |
-| Card Padding   | `24px`       | `24px`       |
-| Transition     | `200ms ease` | `200ms ease` |
+`d` runs 1–5 and renders as the small block meter on each card. Roughly:
+1 fundamentals, 2 comfortable practice, 3 multi-concept, 4 architecture matters,
+5 capstone.
 
+## Filters
 
-## UI component Inventory
-
-1. Input (Search)
-2. Card
-3. Button
+Search by title or summary, filter by built/planned, and filter by difficulty
+band. All client-side — open `index.html` in a browser, no build step.
